@@ -1,0 +1,26 @@
+# Terraform runtime files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+crash.*.log
+*.tfplan
+*.plan
+
+# Secrets and local credentials
+*.pem
+*.key
+*.json.key
+service-account*.json
+kubeconfig
+*.kubeconfig
+
+# Local/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Generated local artifacts
+assets/

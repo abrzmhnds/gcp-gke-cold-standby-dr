@@ -1,0 +1,21 @@
+# TODO: copy this file to terraform.tfvars and replace all values with your own.
+
+cloud_run_image = "your-region-docker.pkg.dev/your-gcp-project-id/your-repository/gke-restore-trigger:latest"
+
+cloud_run_invoker_members = [
+  "user:your-email@example.com"
+]
+
+# TODO: include the roles or custom roles required for your restore pipeline.
+# The exact set depends on your organization policy and GKE module configuration.
+cloud_build_project_roles = [
+  "roles/iam.serviceAccountUser",
+  "roles/logging.logWriter",
+  "roles/serviceusage.serviceUsageConsumer",
+  "roles/gkebackup.editor",
+  # "roles/container.admin",
+  # "roles/compute.admin",
+  # "roles/iam.serviceAccountAdmin",
+  # "roles/resourcemanager.projectIamAdmin",
+  # "organizations/YOUR_ORG_ID/roles/yourCustomTerraformRole",
+]

@@ -1,0 +1,11 @@
+# TODO: copy this file to terraform.tfvars and replace all values with your own.
+
+compute_subnet_name            = "your-bastion-subnet"
+gke_source_cluster_name        = "your-source-gke-cluster"
+gke_target_cluster_name        = "your-target-gke-cluster"
+gke_source_subnet_name         = "your-source-gke-subnet"
+gke_sg_subnet_name             = "your-target-gke-subnet"
+gke_source_pods_range_name     = "your-source-pods-secondary-range"
+gke_source_services_range_name = "your-source-services-secondary-range"
+gke_sg_pods_range_name         = "your-target-pods-secondary-range"
+gke_sg_services_range_name     = "your-target-services-secondary-range"
